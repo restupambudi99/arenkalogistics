@@ -1,8 +1,16 @@
 # Instruksi untuk agent AI
 
 Situs yang live ada di `emdash-starter/` (Astro + EmDash di Cloudflare Workers). Beranda ada di
-`emdash-starter/src/home.html`. Baca `README.md` dan `HANDOFF.md` dulu. File `index.html` di root adalah arsip
+`emdash-starter/src/home.html`. Baca `README.md`, `HANDOFF-CODEX.md`, lalu `HANDOFF.md` untuk sejarah lama. File `index.html` di root adalah arsip
 versi 1 dan tidak dipakai situs live.
+
+## Pencatatan progres dan handoff (permintaan pemilik)
+
+- Setiap perubahan kerja wajib tercatat di Notion proyek **ArenkaLogistics** atau di GitHub repo ini agar manusia dan agent berikutnya bisa mengikuti progres.
+- Untuk perubahan kode, konten, konfigurasi, atau aset: buat commit dengan pesan yang jelas dan push ke GitHub. Catat milestone, keputusan, validasi, dan status deploy di halaman Notion bila relevan.
+- Untuk riset, audit, keputusan, atau progres yang tidak menghasilkan perubahan repo: tambahkan catatan bertanggal ke bagian Progress Log pada halaman Notion proyek.
+- Saat handoff, perbarui `HANDOFF-CODEX.md` jika branch, deployment, status proyek, blockers, atau langkah lanjut berubah. Jangan menyatakan dua sistem tersinkron otomatis; update keduanya secara eksplisit bila diperlukan.
+- Jangan stage file log sementara, secret, `.env`, atau artefak yang tidak terkait.
 
 ## Aturan dari pemilik (Restu)
 
