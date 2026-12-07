@@ -1,0 +1,23 @@
+# Progres audit 7 Desember 2026
+
+Branch: fix/audit-dec-2026. Belum deploy production.
+
+## Konfirmasi pemilik
+- Laut China–Indonesia: tujuan Pelabuhan Jakarta atau Pelabuhan Surabaya.
+- Umum mulai Rp3.500.000/CBM; lartas Rp8.000.000/CBM.
+- Komponen biaya belum dikonfirmasi.
+- Alamat gudang tidak dipublikasikan. Alasan operasional tidak diberikan; jangan mengarang.
+
+## Perubahan lokal, verifikasi belum lengkap
+- P0-1: lima placeholder testimoni dihapus dari source; identitas/kota/kutipan BLOCKED karena data belum tersedia.
+- P0-2: contoh tarif 1 CBM ditambahkan di kalkulator dan terlihat di browser lokal; pesan WhatsApp dipertahankan.
+- P0-3: email kontak/footer menjadi mailto. Alamat lengkap dan hari layanan BLOCKED.
+- P1-2: tautan Refund & Retur ke anchor kontak dihapus sesuai audit; halaman refund belum dibuat karena kebijakan belum diberikan.
+- P2-1: scroll-margin-top awal ditambahkan; perlu uji anchor lengkap.
+
+## Belum selesai
+- P1-1 launcher mobile; P1-3 wilayah layanan BLOCKED; P2-2 header posts; P2-3 audit metadata.
+- Pengujian browser semua CTA dan screenshot sebelum/sesudah belum lengkap.
+- Override viewport browser tidak menghasilkan innerWidth sesuai angka yang diminta (360 diminta menghasilkan 450); jangan klaim lulus empat lebar.
+- Server lokal pnpm run dev --host 127.0.0.1, URL http://127.0.0.1:4321/.
+- Jangan push ke main tanpa persetujuan production. Backlog bagian 6 tidak dikerjakan.

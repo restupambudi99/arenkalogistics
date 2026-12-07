@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}[hidden]{display:none!important}</style>
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}[hidden]{display:none!important}section[id]{scroll-margin-top:110px}
+</style>
 <title>Arenka Logistics</title>
 
 <meta name="description" content="Arenka membantu pembelian dan pengiriman barang dari China ke Indonesia: Titip Beli, Titip Kirim, OEM/ODM, dan Pengadaan, via laut (LCL/FCL) atau udara.">
@@ -1048,11 +1049,6 @@ html.paused *,html.paused *::before,html.paused *::after{animation-play-state:pa
       </div>
       <div class="slider" data-slider data-autoplay>
         <div class="slider-track" id="testi-track">
-          <figure class="quote"><span class="quote-mark" aria-hidden="true">“</span><blockquote><span class="ph ph-block">Tempel ulasan asli pelanggan #1 di sini.</span></blockquote><figcaption><span class="avatar">–</span><span><b><span class="ph">Nama pelanggan</span></b><small>Kota</small></span></figcaption></figure>
-          <figure class="quote"><span class="quote-mark" aria-hidden="true">“</span><blockquote><span class="ph ph-block">Tempel ulasan asli pelanggan #2 di sini.</span></blockquote><figcaption><span class="avatar">–</span><span><b><span class="ph">Nama pelanggan</span></b><small>Kota</small></span></figcaption></figure>
-          <figure class="quote"><span class="quote-mark" aria-hidden="true">“</span><blockquote><span class="ph ph-block">Tempel ulasan asli pelanggan #3 di sini.</span></blockquote><figcaption><span class="avatar">–</span><span><b><span class="ph">Nama pelanggan</span></b><small>Kota</small></span></figcaption></figure>
-          <figure class="quote"><span class="quote-mark" aria-hidden="true">“</span><blockquote><span class="ph ph-block">Tempel ulasan asli pelanggan #4 di sini.</span></blockquote><figcaption><span class="avatar">–</span><span><b><span class="ph">Nama pelanggan</span></b><small>Kota</small></span></figcaption></figure>
-          <figure class="quote"><span class="quote-mark" aria-hidden="true">“</span><blockquote><span class="ph ph-block">Tempel ulasan asli pelanggan #5 di sini.</span></blockquote><figcaption><span class="avatar">–</span><span><b><span class="ph">Nama pelanggan</span></b><small>Kota</small></span></figcaption></figure>
         </div>
         <div class="testi-nav">
           <span class="src">Percakapan asli pelanggan, disunting untuk privasi</span>
@@ -1173,7 +1169,7 @@ html.paused *,html.paused *::before,html.paused *::after{animation-play-state:pa
       <div><h3>Layanan</h3><ul><li><a href="#titip-beli">Titip Beli</a></li><li><a href="#titip-kirim">Titip Kirim</a></li><li><a href="#titip-beli">OEM / ODM</a></li><li><a href="#titip-beli">Pengadaan</a></li></ul></div>
       <div><h3>Perusahaan</h3><ul><li><a href="#kenapa">Kenapa Arenka</a></li><li><a href="#testimoni">Cerita Pelanggan</a></li><li><a href="#kontak">Hubungi Kami</a></li></ul></div>
       <div><h3>Bantuan</h3><ul><li><a href="/kalkulator-cbm">Kalkulator CBM</a></li><li><a href="#cara-kerja">Cara Kerja</a></li><li><a href="#faq">Pertanyaan Umum</a></li><li><a href="#kontak" data-wa="Halo Arenka, saya mau konsultasi gratis.">Konsultasi Gratis</a></li></ul></div>
-      <div><h3>Legal &amp; Kontak</h3><ul><li><a href="/ketentuan">Syarat &amp; Ketentuan</a></li><li><a href="/privasi">Kebijakan Privasi</a></li><li><a href="#kontak">Refund &amp; Retur</a></li><li id="f-email"><span class="ph">isi email</span></li></ul></div>
+      <div><h3>Legal &amp; Kontak</h3><ul><li><a href="/ketentuan">Syarat &amp; Ketentuan</a></li><li><a href="/privasi">Kebijakan Privasi</a></li><li id="f-email"><span class="ph">isi email</span></li></ul></div>
     </div>
     <div class="footer-bottom">
       <span>© 2026 Arenka. Semua hak dilindungi.</span>
@@ -1274,7 +1270,7 @@ const ARENKA = {
     const waShown = '+' + waNumber.slice(0, 2) + ' ' + waNumber.slice(2, 5) + '-' + waNumber.slice(5, 9) + '-' + waNumber.slice(9);
     $('#c-wa').innerHTML = `<a href="https://wa.me/${waNumber}" target="_blank" rel="noopener" aria-label="Chat WhatsApp konsultasi">${waShown} ↗</a>`;
   }
-  if (ARENKA.email) { $('#c-email').textContent = ARENKA.email; $('#f-email').textContent = ARENKA.email; }
+  if (ARENKA.email) { ['#c-email', '#f-email'].forEach(selector => { const link = document.createElement('a'); link.href = 'mailto:' + ARENKA.email; link.textContent = ARENKA.email; $(selector).replaceChildren(link); }); }
   if (ARENKA.instagram) {
     const ig = ARENKA.instagram.replace(/^@/, '');
     $('#c-ig').innerHTML = `<a href="https://www.instagram.com/${encodeURIComponent(ig)}/" target="_blank" rel="noopener">@${ig} ↗</a>`;
