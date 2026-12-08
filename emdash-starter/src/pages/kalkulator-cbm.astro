@@ -17,7 +17,7 @@ const wa = "6285216002219";
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&display=swap" />
-<style>
+<style is:global>
 :root{--heritage:#002e62;--heritage-2:#0b4589;--heritage-deep:#001b3a;--lime:#d0f600;--lime-edge:#a9c700;--ink:#17294a;--muted:#5a6b86;--soft:#eef3f9;--line:#d4deeb;--white:#fff;--font:"Inter","Segoe UI",Arial,sans-serif;color-scheme:light}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;font:400 15px/1.6 var(--font);color:var(--ink);background:var(--soft);-webkit-font-smoothing:antialiased}
@@ -45,9 +45,9 @@ th:nth-child(4),td:nth-child(4){width:13%}
 th:nth-child(5),td:nth-child(5){width:18%}
 th:nth-child(6),td:nth-child(6){width:14%}
 th:nth-child(7),td:nth-child(7){width:10%}
-:global(#rows td){min-width:0}
-:global(#rows td input){display:block;width:100%;min-width:0;padding:9px 8px;font-size:14px}
-:global(#rows td .cbm){white-space:nowrap;font-size:14px}
+#rows td{min-width:0;vertical-align:middle}
+#rows td input{display:block;width:100%;min-width:0;padding:9px 8px;font-size:14px}
+#rows td .cbm{display:block;max-width:100%;overflow-wrap:anywhere;font-size:14px;font-variant-numeric:tabular-nums}
 .rows td .cbm{font-weight:700;color:var(--heritage)}
 .del{border:0;background:transparent;color:#c0392b;font-weight:800;cursor:pointer;font-size:18px;line-height:1;padding:4px 8px}
 .addrow{margin-top:10px;display:inline-flex;align-items:center;gap:8px;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:8px 14px;font-weight:700;color:var(--heritage);cursor:pointer}
@@ -75,16 +75,16 @@ th:nth-child(7),td:nth-child(7){width:10%}
   .table-wrap{overflow:visible}
   .table-wrap table{display:block;width:100%}
   .table-wrap thead{display:none}
-  .table-wrap :global(#rows){display:grid;gap:12px}
-  .table-wrap :global(#rows tr){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px;border:1px solid var(--line);border-radius:12px;background:#fff}
-  .table-wrap :global(#rows td){display:block;min-width:0;padding:0}
-  .table-wrap :global(#rows td::before){content:attr(data-label);display:block;margin:0 0 5px;color:var(--muted);font-size:11px;font-weight:700;letter-spacing:.03em;text-transform:uppercase}
-  .table-wrap :global(#rows td input){display:block;width:100%;min-width:0;padding:9px 10px}
-  .table-wrap :global(#rows td:nth-child(5)){display:none}
-  .table-wrap :global(#rows td:nth-child(6)){grid-column:1;display:block;align-self:end}
-  .table-wrap :global(#rows td:last-child){grid-column:2;display:flex;justify-content:flex-end;align-items:flex-end;align-self:end}
-  .table-wrap :global(#rows td:last-child .del){width:40px;height:38px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--muted);font-size:20px;line-height:1}
-  .table-wrap :global(#rows td:last-child::before){content:none}
+  .table-wrap #rows{display:grid;gap:12px}
+  .table-wrap #rows tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px;border:1px solid var(--line);border-radius:12px;background:#fff}
+  .table-wrap #rows td{display:block;width:auto;min-width:0;padding:0}
+  .table-wrap #rows td::before{content:attr(data-label);display:block;margin:0 0 5px;color:var(--muted);font-size:11px;font-weight:700;letter-spacing:.03em;text-transform:uppercase}
+  .table-wrap #rows td input{display:block;width:100%;min-width:0;padding:9px 10px}
+  .table-wrap #rows td:nth-child(5){display:none}
+  .table-wrap #rows td:nth-child(6){grid-column:1;display:block;align-self:end}
+  .table-wrap #rows td:last-child{grid-column:2;display:flex;justify-content:flex-end;align-items:flex-end;align-self:end}
+  .table-wrap #rows td:last-child .del{width:40px;height:38px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--muted);font-size:20px;line-height:1}
+  .table-wrap #rows td:last-child::before{content:none}
 }
 @media (max-width:460px){ .results{grid-template-columns:1fr} }
 </style>

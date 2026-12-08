@@ -21,3 +21,6 @@ Branch: fix/audit-dec-2026. Belum deploy production.
 - Override viewport browser tidak menghasilkan innerWidth sesuai angka yang diminta (360 diminta menghasilkan 450); jangan klaim lulus empat lebar.
 - Server lokal pnpm run dev --host 127.0.0.1, URL http://127.0.0.1:4321/.
 - Jangan push ke main tanpa persetujuan production. Backlog bagian 6 tidak dikerjakan.
+
+## 8 Desember 2026 — Kolom CBM
+CSS kalkulator dijadikan global pada halaman agar aturan input/td berlaku pada baris yang dibuat JavaScript. Input dibatasi ke lebar sel; angka CBM dapat membungkus dan lebar sel mobile direset. Screenshot desktop dan mobile browser memperlihatkan kolom terpisah; viewport mobile efektif 450 CSS px (override 360 dipetakan browser). Tidak ada overflow horizontal pada ukuran efektif itu. Belum deploy production.
