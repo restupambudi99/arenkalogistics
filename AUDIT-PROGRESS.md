@@ -24,3 +24,6 @@ Branch: fix/audit-dec-2026. Belum deploy production.
 
 ## 8 Desember 2026 — Kolom CBM
 CSS kalkulator dijadikan global pada halaman agar aturan input/td berlaku pada baris yang dibuat JavaScript. Input dibatasi ke lebar sel; angka CBM dapat membungkus dan lebar sel mobile direset. Screenshot desktop dan mobile browser memperlihatkan kolom terpisah; viewport mobile efektif 450 CSS px (override 360 dipetakan browser). Tidak ada overflow horizontal pada ukuran efektif itu. Belum deploy production.
+
+## 8 Desember 2026 — Rilis production disetujui pemilik
+Commit 81fb13a beserta 9625191 sudah dipush fast-forward ke main. Build berhasil. Produksi / dan /kalkulator-cbm HTTP 200; contoh tarif tampil; placeholder dan tautan refund hilang. Browser produksi memastikan input berat dan angka CBM berjarak 16 px, tanpa overlap maupun overflow horizontal pada viewport pemeriksaan. Tugas audit yang belum selesai/BLOCKED tetap terbuka.
