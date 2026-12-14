@@ -16,3 +16,6 @@ Gunakan remote MCP pada klien yang mendukung autentikasi EmDash. Codex/Claude/An
 
 ## Batas verifikasi
 Build bukan bukti bahwa konfigurasi secret, response 9Router, atau semua desktop client berfungsi. Lakukan uji runtime dan permission dengan akun admin sebelum rilis. Panggilan model memakai kuota provider. Tidak ada API key atau akses desktop baru yang dibuat otomatis.
+
+## Verifikasi produksi 14 Desember 2026
+Build sukses. Model Fallback sudah live (73b7707); pengujian browser admin berhasil menghasilkan respons 'Koneksi Arenka AI berhasil.' Secret tidak dibaca/disalin ke repo. Koneksi desktop MCP tetap belum diuji.
