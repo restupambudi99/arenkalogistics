@@ -26,3 +26,6 @@ Sumber: seluruh 5 halaman PDF pemilik; audit OpenSEO baru 979f6480-a329-42dc-8f8
 ## Lanjutkan
 
 Jalankan pnpm run dev --host 127.0.0.1 setelah review tersedia, validasi halaman dan CTA di browser, uji redirect tanpa loop serta query, dan kalkulator campuran 0,54 CBM / 15 karton / volumetrik 90 kg. Cek canonical dan sitemap output runtime, lalu push branch untuk review. Jangan menganggap build sama dengan pengujian browser.
+
+## Verifikasi lanjutan
+Server lokal kini berjalan setelah izin tambahan berhasil. Browser Chrome: halaman layanan utama dan kalkulator tidak overflow horizontal pada 360, 768, 886, 1280 px. Uji kalkulator melalui input browser: dua jenis karton menghasilkan 0.540 CBM, 15 karton, volumetrik 90.0 kg. HTTP lokal kedua halaman Titip Beli/Kirim 200; General 301 ke /posts; trailing slash artikel 301 dan query dipertahankan; sitemap 200 memuat layanan. Branch sudah dipush ke GitHub. Belum deploy production, belum semua CTA/halaman artikel CMS diuji dengan data produksi.
