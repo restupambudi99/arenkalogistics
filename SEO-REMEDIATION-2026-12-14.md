@@ -29,3 +29,6 @@ Jalankan pnpm run dev --host 127.0.0.1 setelah review tersedia, validasi halaman
 
 ## Verifikasi lanjutan
 Server lokal kini berjalan setelah izin tambahan berhasil. Browser Chrome: halaman layanan utama dan kalkulator tidak overflow horizontal pada 360, 768, 886, 1280 px. Uji kalkulator melalui input browser: dua jenis karton menghasilkan 0.540 CBM, 15 karton, volumetrik 90.0 kg. HTTP lokal kedua halaman Titip Beli/Kirim 200; General 301 ke /posts; trailing slash artikel 301 dan query dipertahankan; sitemap 200 memuat layanan. Branch sudah dipush ke GitHub. Belum deploy production, belum semua CTA/halaman artikel CMS diuji dengan data produksi.
+
+## 15 Desember 2026
+Fetch origin/main: tidak ada commit produksi yang belum tercakup branch. HTTP lokal beranda, posts, masuk, privasi, ketentuan, kedua layanan dan artikel supplier statis 200. Artikel CBM CMS lokal 404 karena data lokal tidak tersedia; validasi metadata CMS baru tetap membutuhkan lingkungan dengan data CMS. Production belum diubah. Uji semua CTA secara browser dan screenshot kedua layanan masih belum lengkap.
