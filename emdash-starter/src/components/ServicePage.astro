@@ -1,0 +1,57 @@
+---
+import Base from "../layouts/Base.astro";
+interface Props { kind: "import" | "beli" | "kirim" }
+const { kind } = Astro.props;
+const buying = kind === "beli";
+const overview = kind === "import";
+const title = overview ? "Jasa Import China ke Indonesia" : buying ? "Titip Beli Barang dari China" : "Titip Kirim Barang dari China";
+const path = overview ? "/jasa-import-china" : `/layanan/titip-${buying ? "beli" : "kirim"}`;
+const description = overview
+ ? "Layanan impor China ke Indonesia dari Arenka: pilih Titip Beli atau Titip Kirim, pahami proses, siapkan data barang, dan konsultasikan estimasi biaya."
+ : buying ? "Titip Beli Arenka membantu pembelian dari China: kirim link produk, tinjau penawaran, lalu pantau pemeriksaan dan pengiriman barang ke Indonesia."
+ : "Titip Kirim Arenka untuk barang yang sudah Anda beli di China. Pelajari marking, penerimaan gudang, konfirmasi biaya, dan pengiriman ke Indonesia.";
+const steps = buying ? [
+ ["Kirim link atau spesifikasi", "Bagikan link produk, jumlah, varian, bahan, serta kebutuhan kustomisasi bila ada."],
+ ["Terima penawaran", "Kami cek harga dan stok ke penjual, lalu kirim rincian biaya untuk persetujuan Anda."],
+ ["Kami belikan dan cek", "Pesanan dibayar ke penjual, lalu diperiksa saat tiba di gudang."],
+ ["Berangkat ke Indonesia", "Barang dikirim sesuai jalur pilihan, termasuk pengurusan bea cukai."],
+ ["Barang sampai", "Kiriman diantar ke alamat Anda sesuai penawaran; statusnya bisa dicek dari akun."],
+] : [
+ ["Supplier kirim ke gudang kami", "Dapatkan instruksi gudang dan kode marking dari admin sebelum supplier mengirim. Pastikan tiap karton diberi kode Anda."],
+ ["Diterima dan diperiksa", "Barang dihitung, dicek kondisinya, lalu digabung jadi satu kiriman sesuai kebutuhan."],
+ ["Biaya dikonfirmasi", "Ongkos dihitung dari berat dan volume aktual, lalu menunggu persetujuan Anda."],
+ ["Berangkat ke Indonesia", "Barang dikirim lewat jalur pilihan. Proses bea cukai kami tangani."],
+ ["Lunasi dan terima", "Selesaikan pembayaran, lalu barang diantar ke alamat Anda sesuai penawaran."],
+];
+---
+<Base rawTitle title={`${title} | Arenka`} description={description} canonical={`https://arenkalogistics.com${path}`}>
+ <article class="service-detail">
+ <p><a href="/">Beranda</a> / Layanan</p>
+ <h1>{title}</h1>
+ <p>{description}</p>
+ <p><a href="/#kontak">Konsultasi Gratis</a> · <a href="/masuk">Masuk ke akun</a></p>
+ <h2>Pilih sesuai kebutuhan Anda</h2>
+ <p><a href="/layanan/titip-beli">Titip Beli</a> membantu Anda yang membutuhkan bantuan pembelian. <a href="/layanan/titip-kirim">Titip Kirim</a> untuk Anda yang sudah membeli sendiri dan memerlukan pengiriman dari China. <a href="/jasa-import-china">Lihat ringkasan layanan impor</a>.</p>
+ {overview ? <>
+ <h2>Jalur laut dan udara</h2>
+ <p>Arenka melayani pengiriman laut LCL, FCL, dan udara. LCL menggabungkan kiriman dalam kontainer; FCL menggunakan satu kontainer penuh. Pilihan jalur perlu mempertimbangkan dimensi, berat, jenis barang, dan kebutuhan waktu Anda.</p>
+ <p>Bandingkan <a href="/posts/lcl-vs-fcl-pengiriman-laut-impor-china">LCL dan FCL</a>, atau pelajari <a href="/posts/jasa-import-china-ke-indonesia">panduan memilih jasa impor</a>.</p>
+ <h2>Dari pembelian sampai penerimaan</h2>
+ <p>Mulai dari kebutuhan barang dan pemeriksaan supplier, lanjutkan dengan penawaran tertulis, penerimaan gudang, konfirmasi pengiriman, serta penerimaan barang. Rincian lima langkah tersedia di halaman masing-masing layanan dan <a href="/#cara-kerja">Cara Kerja Arenka</a>.</p>
+ </> : <>
+ <h2>Lima langkah {buying ? "Titip Beli" : "Titip Kirim"}</h2>
+ <ol>{steps.map(([heading, text]) => <li><h3>{heading}</h3><p>{text}</p></li>)}</ol>
+ </>}
+ {buying && <><h2>Supplier, sampel, dan jumlah pembelian</h2><p>Titip Beli tanpa minimum pembelian dari Arenka. Ketentuan jumlah minimum dari penjual atau pabrik tetap perlu diperiksa pada tiap produk. Untuk link 1688, Alibaba, atau Taobao, kirim detail produk ke admin agar ketersediaan dan proses pembeliannya diperiksa terlebih dahulu.</p><p>Pelajari <a href="/posts/cara-mencari-supplier-tangan-pertama-1688">cara memeriksa supplier 1688</a>. Profil toko dan lencana platform tidak cukup untuk membuktikan bahwa penjual adalah pabrik langsung. Minta bukti produksi, spesifikasi tertulis, dan sampel bila diperlukan.</p></>}
+ {!buying && <><h2>Marking dan konsolidasi gudang</h2><p>Kode marking menghubungkan setiap karton dengan pemiliknya. Minta instruksi dari admin sebelum pengiriman supplier, termasuk format label dan penerima. Jika barang berasal dari beberapa supplier, sampaikan jumlah karton dan perkiraan kedatangan agar penggabungan kiriman dapat dikoordinasikan.</p></>}
+ <h2>Biaya apa yang perlu dikonfirmasi?</h2>
+ <p>Tarif laut China–Indonesia untuk barang umum mulai Rp3.500.000 per CBM; kategori lartas Rp8.000.000 per CBM. Tujuan tarif ini pelabuhan Jakarta atau pelabuhan Surabaya. Harga akhir bergantung pada pemeriksaan barang dan penawaran admin.</p>
+ <p>Minta rincian tertulis mengenai biaya barang bila Titip Beli, pengiriman supplier ke gudang, penanganan, pengiriman internasional, bea masuk dan pajak, serta pengantaran dari pelabuhan ke alamat Anda. Komponen yang termasuk dalam tarif harus dikonfirmasi dalam penawaran; tarif pelabuhan tidak dapat langsung dianggap sebagai total biaya sampai alamat.</p>
+ <p><a href="/kalkulator-cbm">Hitung volume di kalkulator CBM</a> sebelum meminta estimasi. Minimum pengiriman, estimasi waktu, dan tarif udara/FCL perlu dikonfirmasi ke admin sesuai barang dan jalur.</p>
+ <h2>Siapkan data sebelum konsultasi</h2>
+ <ul><li>Link atau foto produk dan spesifikasinya.</li><li>Jumlah barang, jumlah karton, dimensi luar kemasan, dan berat per karton.</li><li>Kota asal di China, tujuan di Indonesia, dan kebutuhan waktu.</li><li>Invoice atau packing list bila sudah tersedia; sebutkan jika barang memakai baterai, cairan, merek, atau membutuhkan izin khusus.</li></ul>
+ <p>Tidak semua barang dapat diterima. Jenis produk, HS Code, dan persyaratan larangan atau pembatasan harus diperiksa sebelum pembelian atau pengiriman. Admin perlu memeriksa kelayakan barang terlebih dahulu.</p>
+ <p><a href="/#kontak">Hubungi admin Arenka untuk meninjau kebutuhan Anda</a>. Untuk ketentuan resmi, baca <a href="/ketentuan">Ketentuan Layanan</a> dan <a href="/privasi">Kebijakan Privasi</a>.</p>
+ </article>
+</Base>
+<style>.service-detail li{margin-bottom:16px}.service-detail h3{margin-bottom:5px}.service-detail{overflow-wrap:anywhere}</style>

@@ -71,7 +71,7 @@ th:nth-child(7),td:nth-child(7){width:10%}
 .foot{text-align:center;color:var(--muted);font-size:13px;padding:22px}
 @media (max-width:760px){
   .results{grid-template-columns:1fr 1fr}
-  th.hidem,td.hidem{display:none}
+
   .table-wrap{overflow:visible}
   .table-wrap table{display:block;width:100%}
   .table-wrap thead{display:none}
@@ -80,7 +80,7 @@ th:nth-child(7),td:nth-child(7){width:10%}
   .table-wrap #rows td{display:block;width:auto;min-width:0;padding:0}
   .table-wrap #rows td::before{content:attr(data-label);display:block;margin:0 0 5px;color:var(--muted);font-size:11px;font-weight:700;letter-spacing:.03em;text-transform:uppercase}
   .table-wrap #rows td input{display:block;width:100%;min-width:0;padding:9px 10px}
-  .table-wrap #rows td:nth-child(5){display:none}
+
   .table-wrap #rows td:nth-child(6){grid-column:1;display:block;align-self:end}
   .table-wrap #rows td:last-child{grid-column:2;display:flex;justify-content:flex-end;align-items:flex-end;align-self:end}
   .table-wrap #rows td:last-child .del{width:40px;height:38px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--muted);font-size:20px;line-height:1}
@@ -142,6 +142,13 @@ th:nth-child(7),td:nth-child(7){width:10%}
       <li>Barang lartas, contoh 1 CBM: <strong>Rp8.000.000</strong> (tarif Rp8.000.000/CBM).</li>
     </ul>
     <p>Harga final dikonfirmasi admin sebelum pengiriman disetujui. Komponen biaya yang termasuk serta biaya lanjutan dari pelabuhan perlu dikonfirmasi kepada admin.</p>
+  </section>
+  <section class="how">
+    <h2>Contoh karton campuran dan angka desimal</h2>
+    <p>10 karton berukuran 40 × 30 × 20 cm menghasilkan 0,24 CBM. Tambahkan 5 karton 50 × 40 × 30 cm yang menghasilkan 0,30 CBM. Totalnya 0,54 CBM untuk 15 karton.</p>
+    <p>Untuk ukuran desimal 40,5 × 30 × 20 cm, volume per karton adalah 0,0243 CBM. Pilih satuan sebelum mengisi; kolom angka mengikuti tanda desimal yang didukung browser Anda. Gunakan dimensi luar kemasan akhir.</p>
+    <p>Dengan pembagi 6.000 yang digunakan kalkulator ini, volume 0,54 CBM setara berat volumetrik udara 90 kg. Pembagi dan berat tertagih akhir perlu dikonfirmasi sesuai penawaran jalur. CBM adalah volume, bukan berat aktual barang.</p>
+    <p><a href="/jasa-import-china">Pilih layanan impor</a> atau <a href="/layanan/titip-kirim">pelajari Titip Kirim</a> setelah menghitung kebutuhan Anda.</p>
   </section>
   <section class="how">
     <h2>Cara menghitung CBM</h2>

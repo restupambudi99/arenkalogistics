@@ -8,6 +8,7 @@ import { Image } from "emdash/ui";
 import Base from "../../layouts/Base.astro";
 
 const slug = decodeSlug(Astro.params.slug);
+if (slug === "general") return Astro.redirect("/posts", 301);
 const termsResult = await getTaxonomyTermsWithCacheHint("category", {
 	includeCounts: false,
 });

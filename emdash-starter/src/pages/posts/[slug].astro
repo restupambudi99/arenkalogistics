@@ -51,6 +51,14 @@ const docTitle =
 		? pageTitle
 		: `${pageTitle} | ${siteTitle}`;
 
+const searchTitles: Record<string, string> = {
+ "cara-menghitung-ongkir-cbm-impor-china": "Cara Menghitung CBM & Ongkir Impor China | Arenka",
+ "lcl-vs-fcl-pengiriman-laut-impor-china": "LCL vs FCL: Pilih Pengiriman Impor China | Arenka",
+};
+const searchDescription = slug === "jasa-import-china-ke-indonesia"
+ ? "Pahami Titip Beli dan Titip Kirim dari China ke Indonesia: alur, komponen biaya, serta data untuk meminta estimasi Arenka."
+ : seo.description;
+
 // Preview image: the SEO image field can hold a bare media id, which the media
 // endpoint cannot serve (404). Only trust it when it points at an image file;
 // otherwise use the featured image, then the site-wide preview image.
@@ -103,11 +111,11 @@ const related = latest.filter((p) => p.id !== post.id).slice(0, 4);
 ---
 
 <Base
-	title={docTitle}
+	title={searchTitles[slug] || docTitle}
 	rawTitle
 	pageTitle={seo.ogTitle}
-	description={seo.description}
-	canonical={seo.canonical}
+	description={searchDescription}
+	canonical={pageUrl}
 	image={ogImage}
 	pageType="article"
 	articleMeta={{ publishedTime: publishedIso, modifiedTime: modifiedIso }}
@@ -155,6 +163,7 @@ const related = latest.filter((p) => p.id !== post.id).slice(0, 4);
 		}
 
 		<PortableText value={post.data.content} />
+		<p>Butuh bantuan untuk barang Anda? Pelajari <a href="/jasa-import-china">layanan impor China</a>, <a href="/layanan/titip-beli">Titip Beli</a>, atau <a href="/layanan/titip-kirim">Titip Kirim</a>.</p>
 
 		{
 			tags.length > 0 && (

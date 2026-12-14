@@ -69,3 +69,6 @@ Mengembangkan dan memelihara website Arenka Logistics untuk bisnis impor Chinaâ€
 Plugin arenka-ai sudah live dan aktif. API key dimasukkan pemilik melalui pengaturan secret, tanpa disalin ke repo. Uji model hermes menghasilkan HTTP 404; nama itu adalah label API key. Pemilik memilih combo Fallback (kapitalisasi sesuai dashboard). Perubahan model sedang dibuild/deploy. Halaman admin: /_emdash/admin/plugins/arenka-ai/assistant. Desktop MCP belum diuji. Branch kerja feat/arenka-ai-connector; push main memicu production.
 
 Verifikasi produksi 14 Des 2026: commit 73b7707 sudah live, halaman admin menunjukkan Fallback dan API key tersimpan. Uji prompt singkat melalui tombol Buat usulan menghasilkan 'Koneksi Arenka AI berhasil.' Tidak ada artikel dibuat/diterbitkan; MCP desktop belum dikonfigurasi atau diuji.
+
+## SEO 14 Desember 2026
+Branch fix/seo-audit-dec14 berisi perbaikan audit PDF. Rincian dan blocker pada SEO-REMEDIATION-2026-12-14.md. Build sukses, belum browser-tested/deploy. Automatic approval review untuk dev server gagal karena usage limit, jangan bypass. OpenSEO tidak lagi tersedia di tool sesi saat pelaporan.

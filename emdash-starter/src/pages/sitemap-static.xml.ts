@@ -6,6 +6,9 @@ const site = "https://arenkalogistics.com";
 const paths = [
 	"/",
 	"/posts",
+	"/jasa-import-china",
+	"/layanan/titip-beli",
+	"/layanan/titip-kirim",
 	"/posts/cara-mencari-supplier-tangan-pertama-1688",
 	"/kalkulator-cbm",
 	"/privasi",
