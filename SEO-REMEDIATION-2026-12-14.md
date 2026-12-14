@@ -32,3 +32,6 @@ Server lokal kini berjalan setelah izin tambahan berhasil. Browser Chrome: halam
 
 ## 15 Desember 2026
 Fetch origin/main: tidak ada commit produksi yang belum tercakup branch. HTTP lokal beranda, posts, masuk, privasi, ketentuan, kedua layanan dan artikel supplier statis 200. Artikel CBM CMS lokal 404 karena data lokal tidak tersedia; validasi metadata CMS baru tetap membutuhkan lingkungan dengan data CMS. Production belum diubah. Uji semua CTA secara browser dan screenshot kedua layanan masih belum lengkap.
+
+## Deploy produksi 15 Desember 2026
+Diotorisasi pemilik: lanjutkan sampai deploy. Build terakhir exit 0. Push main 73b7707 ke 5dd8976 memicu deploy. Verifikasi HTTPS produksi: tiga halaman layanan 200 dengan title baru; kategori General 301 /posts; artikel trailing slash 301 mempertahankan query; artikel CBM 200 dengan title baru; sitemap 200 memuat layanan. Belum ada pengukuran Core Web Vitals atau bukti perubahan ranking. Pemeriksaan visual browser kedua layanan dan seluruh CTA masih terbatas; jangan klaim semua pengujian selesai.
