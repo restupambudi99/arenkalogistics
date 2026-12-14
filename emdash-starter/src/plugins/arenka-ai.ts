@@ -11,7 +11,7 @@ export function createPlugin() {
     routes: {
       status: { permission: "plugins:manage", handler: async (ctx) => ({
         endpoint: "https://arenkalogistics.com/_emdash/api/mcp",
-        provider: "https://9routers.vpsarenka.site/v1", model: "hermes",
+        provider: "https://9routers.vpsarenka.site/v1", model: "Fallback",
         configured: Boolean(await ctx.settings.get("apiKey")),
       }) },
       generate: { permission: "plugins:manage", handler: async (ctx) => {
@@ -25,7 +25,7 @@ export function createPlugin() {
         try {
           const response = await ctx.http.fetch("https://9routers.vpsarenka.site/v1/chat/completions", {
             method: "POST", headers: { "Content-Type": "application/json", Authorization: `Bearer ${apiKey}` },
-            body: JSON.stringify({ model: "hermes", max_tokens: 2000, messages: [
+            body: JSON.stringify({ model: "Fallback", max_tokens: 2000, messages: [
               { role: "system", content: "Anda asisten editorial Arenka Logistics. Tulis dalam bahasa Indonesia. Jangan mengarang tarif, testimoni, alamat, kebijakan, atau klaim bisnis. Kembalikan usulan konten untuk ditinjau manusia." },
               { role: "user", content: input.prompt }
             ] }), signal: AbortSignal.timeout(45000), redirect: "error",

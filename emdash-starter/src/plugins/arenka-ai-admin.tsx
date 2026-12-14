@@ -17,7 +17,7 @@ function AiPage() {
   }
   return <main style={{ maxWidth: 860, padding: 24, overflowWrap: "anywhere" }}>
     <h1>Arenka AI &amp; MCP</h1>
-    <p>9Router · hermes · {configured ? "API key tersimpan" : "API key belum disiapkan"}</p>
+    <p>9Router · Fallback · {configured ? "API key tersimpan" : "API key belum disiapkan"}</p>
     <p>Atur API key rahasia pada pengaturan plugin Arenka AI di menu Plugins. Isi prompt akan dikirim ke 9Router saat Anda menekan Buat usulan.</p>
     <label htmlFor="ai-prompt">Instruksi konten</label>
     <textarea id="ai-prompt" maxLength={12000} value={prompt} onChange={e => setPrompt(e.target.value)} rows={8} style={{ display: "block", width: "100%", color: "#17294a", background: "#fff", padding: 12, borderRadius: 8, marginBlock: 12 }} />

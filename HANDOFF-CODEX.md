@@ -64,3 +64,6 @@ Mengembangkan dan memelihara website Arenka Logistics untuk bisnis impor China�
 
 - **24 Nov 2026 — Audit artikel dan optimasi gambar:** audit teknis 7 artikel; gambar CMS dikonversi dan dipetakan ke template artikel serta listing; perubahan dipush di commit `1d3b8e2` dan build produksi sukses.
 - **6 Des 2026 — Penyiapan handoff:** halaman proyek Notion dan dokumen handoff ini dibuat; kebijakan pencatatan progres ditambahkan ke `AGENTS.md`.
+
+## 14 Desember 2026 — Arenka AI
+Plugin arenka-ai sudah live dan aktif. API key dimasukkan pemilik melalui pengaturan secret, tanpa disalin ke repo. Uji model hermes menghasilkan HTTP 404; nama itu adalah label API key. Pemilik memilih combo Fallback (kapitalisasi sesuai dashboard). Perubahan model sedang dibuild/deploy. Halaman admin: /_emdash/admin/plugins/arenka-ai/assistant. Desktop MCP belum diuji. Branch kerja feat/arenka-ai-connector; push main memicu production.

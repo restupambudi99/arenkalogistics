@@ -1,6 +1,6 @@
 # Arenka AI & MCP
 
-Status: branch fitur, belum production. Build berhasil; belum ada pengujian provider dengan API key asli atau validasi browser admin.
+Status: plugin aktif di production. Secret tersimpan dan status plugin terverifikasi melalui browser admin. Uji hermes mendapat HTTP 404; pemilik memilih combo Fallback. Pengujian ulang menunggu deploy perubahan model.
 
 ## Setelah rilis disetujui
 1. Admin masuk CMS dan buka Plugins, aktifkan arenka-ai bila belum aktif.
@@ -8,7 +8,7 @@ Status: branch fitur, belum production. Build berhasil; belum ada pengujian prov
 3. Buka /_emdash/admin/plugins/arenka-ai/assistant.
 4. Buat instruksi singkat dan tekan Buat usulan. Tinjau fakta sebelum menyalin ke editor. Plugin tidak menyimpan/menerbitkan artikel otomatis.
 
-Provider tetap: https://9routers.vpsarenka.site/v1, model hermes. Plugin mengirim prompt hanya setelah tombol generate diklik. Endpoint bersifat private dengan permission plugins:manage dan pemeriksaan CSRF host. Error provider tidak menyertakan respons mentah atau key.
+Provider tetap: https://9routers.vpsarenka.site/v1, model Fallback. Plugin mengirim prompt hanya setelah tombol generate diklik. Endpoint bersifat private dengan permission plugins:manage dan pemeriksaan CSRF host. Error provider tidak menyertakan respons mentah atau key.
 
 ## MCP desktop
 Server MCP bawaan: https://arenkalogistics.com/_emdash/api/mcp
