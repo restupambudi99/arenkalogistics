@@ -9,12 +9,13 @@ export function createPlugin() {
     capabilities: ["network:request"], allowedHosts: ["9routers.vpsarenka.site"],
     admin: { settingsSchema },
     routes: {
-      status: { permission: "plugins:manage", handler: async (_route, ctx) => ({
+      status: { permission: "plugins:manage", handler: async (ctx) => ({
         endpoint: "https://arenkalogistics.com/_emdash/api/mcp",
         provider: "https://9routers.vpsarenka.site/v1", model: "hermes",
         configured: Boolean(await ctx.settings.get("apiKey")),
       }) },
-      generate: { permission: "plugins:manage", handler: async (route, ctx) => {
+      generate: { permission: "plugins:manage", handler: async (ctx) => {
+        const route = ctx;
         if (route.request.method !== "POST") return { ok: false, error: "POST_REQUIRED" };
         const input = route.input as { prompt?: unknown };
         if (typeof input?.prompt !== "string" || !input.prompt.trim() || input.prompt.length > 12000)

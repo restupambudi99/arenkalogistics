@@ -30,3 +30,6 @@ Commit 81fb13a beserta 9625191 sudah dipush fast-forward ke main. Build berhasil
 
 ## 14 Desember 2026 — Integrasi AI (belum live)
 Plugin native arenka-ai disiapkan dengan status route dan generator 9Router, base HTTPS tetap dan model hermes. API key memakai settings secret EmDash. Belum ada halaman generator interaktif atau uji provider karena API key belum tersedia. MCP tetap memakai endpoint bawaan. Perlu validasi autentikasi, tampilan CMS dan koneksi desktop sebelum dianggap selesai. Tidak deploy production.
+
+## 14 Desember 2026 — Halaman generator AI
+Halaman React Arenka AI & MCP ditambahkan, handler native dikoreksi menjadi satu RouteContext dan respons UI membaca envelope.data. Dokumentasi ARENKA-AI-SETUP.md ditambahkan. Provider belum diuji karena key belum tersedia; browser admin dan klien desktop belum divalidasi. Tetap branch fitur, belum deploy.
