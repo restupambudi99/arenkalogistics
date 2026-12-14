@@ -27,3 +27,6 @@ CSS kalkulator dijadikan global pada halaman agar aturan input/td berlaku pada b
 
 ## 8 Desember 2026 — Rilis production disetujui pemilik
 Commit 81fb13a beserta 9625191 sudah dipush fast-forward ke main. Build berhasil. Produksi / dan /kalkulator-cbm HTTP 200; contoh tarif tampil; placeholder dan tautan refund hilang. Browser produksi memastikan input berat dan angka CBM berjarak 16 px, tanpa overlap maupun overflow horizontal pada viewport pemeriksaan. Tugas audit yang belum selesai/BLOCKED tetap terbuka.
+
+## 14 Desember 2026 — Integrasi AI (belum live)
+Plugin native arenka-ai disiapkan dengan status route dan generator 9Router, base HTTPS tetap dan model hermes. API key memakai settings secret EmDash. Belum ada halaman generator interaktif atau uji provider karena API key belum tersedia. MCP tetap memakai endpoint bawaan. Perlu validasi autentikasi, tampilan CMS dan koneksi desktop sebelum dianggap selesai. Tidak deploy production.
