@@ -33,3 +33,6 @@ Plugin native arenka-ai disiapkan dengan status route dan generator 9Router, bas
 
 ## 14 Desember 2026 — Halaman generator AI
 Halaman React Arenka AI & MCP ditambahkan, handler native dikoreksi menjadi satu RouteContext dan respons UI membaca envelope.data. Dokumentasi ARENKA-AI-SETUP.md ditambahkan. Provider belum diuji karena key belum tersedia; browser admin dan klien desktop belum divalidasi. Tetap branch fitur, belum deploy.
+
+## 14 Desember 2026 — Deploy plugin disetujui
+Commit 30da241 dipush ke main. Bundle admin produksi PluginRegistry.BGPpj76F.js memuat arenka-ai dan Arenka AI. Homepage 200, endpoint plugin tanpa sesi mengembalikan 401. Konektor Cloudflare hanya akses akun Arenkabiz sehingga status build akun Logistics tidak dapat dibaca. Browser CMS meminta login; API key belum dimasukkan dan uji provider belum dilakukan.
