@@ -1,0 +1,163 @@
+[
+  {
+    "path": "/",
+    "samples": [
+      {
+        "status": 200,
+        "headersMs": 1044,
+        "htmlMs": 1055,
+        "htmlBytes": 120323
+      },
+      {
+        "status": 200,
+        "headersMs": 72,
+        "htmlMs": 76,
+        "htmlBytes": 120323
+      },
+      {
+        "status": 200,
+        "headersMs": 63,
+        "htmlMs": 66,
+        "htmlBytes": 120323
+      }
+    ]
+  },
+  {
+    "path": "/jasa-import-china",
+    "samples": [
+      {
+        "status": 200,
+        "headersMs": 107,
+        "htmlMs": 109,
+        "htmlBytes": 10059
+      },
+      {
+        "status": 200,
+        "headersMs": 73,
+        "htmlMs": 74,
+        "htmlBytes": 10059
+      },
+      {
+        "status": 200,
+        "headersMs": 63,
+        "htmlMs": 63,
+        "htmlBytes": 10059
+      }
+    ]
+  },
+  {
+    "path": "/layanan/titip-beli",
+    "samples": [
+      {
+        "status": 200,
+        "headersMs": 67,
+        "htmlMs": 67,
+        "htmlBytes": 10442
+      },
+      {
+        "status": 200,
+        "headersMs": 66,
+        "htmlMs": 66,
+        "htmlBytes": 10442
+      },
+      {
+        "status": 200,
+        "headersMs": 63,
+        "htmlMs": 64,
+        "htmlBytes": 10442
+      }
+    ]
+  },
+  {
+    "path": "/layanan/titip-kirim",
+    "samples": [
+      {
+        "status": 200,
+        "headersMs": 174,
+        "htmlMs": 176,
+        "htmlBytes": 10191
+      },
+      {
+        "status": 200,
+        "headersMs": 42,
+        "htmlMs": 42,
+        "htmlBytes": 10191
+      },
+      {
+        "status": 200,
+        "headersMs": 41,
+        "htmlMs": 41,
+        "htmlBytes": 10191
+      }
+    ]
+  },
+  {
+    "path": "/posts",
+    "samples": [
+      {
+        "status": 200,
+        "headersMs": 103,
+        "htmlMs": 104,
+        "htmlBytes": 15000
+      },
+      {
+        "status": 200,
+        "headersMs": 99,
+        "htmlMs": 99,
+        "htmlBytes": 15000
+      },
+      {
+        "status": 200,
+        "headersMs": 108,
+        "htmlMs": 108,
+        "htmlBytes": 15000
+      }
+    ]
+  },
+  {
+    "path": "/posts/cara-menghitung-ongkir-cbm-impor-china",
+    "samples": [
+      {
+        "status": 200,
+        "headersMs": 101,
+        "htmlMs": 101,
+        "htmlBytes": 13830
+      },
+      {
+        "status": 200,
+        "headersMs": 119,
+        "htmlMs": 120,
+        "htmlBytes": 13830
+      },
+      {
+        "status": 200,
+        "headersMs": 83,
+        "htmlMs": 84,
+        "htmlBytes": 13830
+      }
+    ]
+  },
+  {
+    "path": "/kalkulator-cbm",
+    "samples": [
+      {
+        "status": 200,
+        "headersMs": 31,
+        "htmlMs": 33,
+        "htmlBytes": 7592
+      },
+      {
+        "status": 200,
+        "headersMs": 34,
+        "htmlMs": 36,
+        "htmlBytes": 7592
+      },
+      {
+        "status": 200,
+        "headersMs": 31,
+        "htmlMs": 32,
+        "htmlBytes": 7592
+      }
+    ]
+  }
+]
