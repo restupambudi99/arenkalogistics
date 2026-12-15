@@ -25,6 +25,9 @@ function AiPage() {
     <p role="alert">{error}</p>
     {output && <section><h2>Usulan untuk ditinjau</h2><pre style={{ whiteSpace: "pre-wrap", font: "inherit" }}>{output}</pre><p>Tinjau fakta dan salin ke editor artikel jika sudah sesuai. Konten tidak disimpan atau diterbitkan otomatis.</p></section>}
     <h2>Koneksi MCP desktop</h2>
+    <p><a href="https://github.com/restupambudi99/arenkalogistics/blob/main/ARENKA-MCP.md" target="_blank" rel="noopener noreferrer">Panduan lengkap Codex Desktop, Claude Desktop, OpenCode, dan Muse</a></p>
+    <pre style={{ whiteSpace: "pre-wrap", overflowWrap: "anywhere" }}>codex mcp add arenka-cms --url https://arenkalogistics.com/_emdash/api/mcp{"\n"}codex mcp login arenka-cms</pre>
+    <p>Claude Desktop: tambahkan custom connector remote bila tersedia pada akun Anda. OpenCode: gunakan server MCP bertipe remote. Selesaikan login EmDash dan tinjau izin pada aplikasi masing-masing. Untuk Muse, kompatibilitas bergantung pada aplikasi dan versinya.</p>
     <p>Endpoint: <code>https://arenkalogistics.com/_emdash/api/mcp</code></p>
     <p>Gunakan koneksi remote MCP yang mendukung autentikasi EmDash. Otorisasi akun dan izin pada aplikasi masing-masing. API key 9Router hanya untuk model, bukan token akses CMS.</p>
   </main>;
