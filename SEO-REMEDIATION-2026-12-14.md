@@ -35,3 +35,6 @@ Fetch origin/main: tidak ada commit produksi yang belum tercakup branch. HTTP lo
 
 ## Deploy produksi 15 Desember 2026
 Diotorisasi pemilik: lanjutkan sampai deploy. Build terakhir exit 0. Push main 73b7707 ke 5dd8976 memicu deploy. Verifikasi HTTPS produksi: tiga halaman layanan 200 dengan title baru; kategori General 301 /posts; artikel trailing slash 301 mempertahankan query; artikel CBM 200 dengan title baru; sitemap 200 memuat layanan. Belum ada pengukuran Core Web Vitals atau bukti perubahan ranking. Pemeriksaan visual browser kedua layanan dan seluruh CTA masih terbatas; jangan klaim semua pengujian selesai.
+
+## GSC media remediation
+Screenshots identify media URLs blocked by robots. Added Allow /_emdash/api/media/file/ to every crawler group, preserving admin disallow. Two known stale media IDs redirect to existing optimized HS Code/CBM covers. Third supplier media has no verified replacement mapping and is not redirected. CBM public URL HTTP200 without X-Robots-Tag noindex; /masuk intentionally noindex. Build exit0; Google recrawl/request indexing remains owner action.
